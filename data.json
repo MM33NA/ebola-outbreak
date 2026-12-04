@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "google_trends_surveillance": {
     "search_timeline": {
       "Ebola": [
@@ -25047,11 +25047,11 @@
     }
   ],
   "summary": {
-    "confirmedDRC": 12021,
-    "confirmedDeaths": 5904,
+    "confirmedDRC": 12484,
+    "confirmedDeaths": 6162,
     "ugandaCases": 20,
     "ugandaDeaths": 2,
-    "cfrPercent": 49.0,
+    "cfrPercent": 49.3,
     "dataSource": "ECDC"
   },
   "timeline": [
@@ -25454,10 +25454,15 @@
       "date": "2026-11-24",
       "cases": 12041,
       "deaths": 5906
+    },
+    {
+      "date": "2026-12-01",
+      "cases": 12504,
+      "deaths": 6164
     }
   ],
   "trajectory_analysis": {
-    "computed_at": "2026-12-03",
+    "computed_at": "2026-12-04",
     "cfr_trend": {
       "points": [
         {
@@ -25779,27 +25784,31 @@
         {
           "date": "2026-11-24",
           "cfr_percent": 49.05
+        },
+        {
+          "date": "2026-12-01",
+          "cfr_percent": 49.3
         }
       ],
       "summary": {
-        "current_cfr_percent": 49.05,
+        "current_cfr_percent": 49.3,
         "min_cfr_percent": 9.82,
         "max_cfr_percent": 50.0,
-        "recent_avg_percent": 48.93,
+        "recent_avg_percent": 49.07,
         "direction": "stable"
       }
     },
     "growth_rate": {
       "start_date": "2026-05-16",
-      "end_date": "2026-11-24",
-      "growth_rate_per_day": 0.0222,
-      "doubling_time_days": 31.2,
+      "end_date": "2026-12-01",
+      "growth_rate_per_day": 0.0217,
+      "doubling_time_days": 31.9,
       "doubling_time_ci": {
-        "doubling_time_low": 27.7,
-        "doubling_time_high": 35.9
+        "doubling_time_low": 28.3,
+        "doubling_time_high": 36.6
       },
-      "r_squared": 0.748,
-      "n_points": 80
+      "r_squared": 0.7441,
+      "n_points": 81
     },
     "search_correlation": {
       "n": 198,
