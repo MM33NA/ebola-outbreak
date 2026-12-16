@@ -974,6 +974,10 @@
         {
           "time": "2026-12-15",
           "score": 2
+        },
+        {
+          "time": "2026-12-16",
+          "score": 2
         }
       ],
       "Symptoms": [
@@ -1947,6 +1951,10 @@
         },
         {
           "time": "2026-12-15",
+          "score": 0
+        },
+        {
+          "time": "2026-12-16",
           "score": 0
         }
       ],
@@ -2922,68 +2930,87 @@
         {
           "time": "2026-12-15",
           "score": 0
+        },
+        {
+          "time": "2026-12-16",
+          "score": 0
         }
       ]
     },
     "rising_searches": [
       {
         "query": "malattia da virus ebola",
-        "breakout_value": "45600",
-        "type": "rising"
-      },
-      {
-        "query": "ebola update in uganda today",
-        "breakout_value": "8750",
-        "type": "rising"
-      },
-      {
-        "query": "\u00e9pid\u00e9mie de maladie \u00e0 virus ebola en afrique de l ouest",
-        "breakout_value": "3850",
-        "type": "rising"
-      },
-      {
-        "query": "maladie \u00e0 virus ebola",
-        "breakout_value": "2800",
-        "type": "rising"
-      },
-      {
-        "query": "ebola bundibugyo",
-        "breakout_value": "2150",
-        "type": "rising"
-      },
-      {
-        "query": "gor\u0105czka krwotoczna ebola",
-        "breakout_value": "2150",
-        "type": "rising"
-      },
-      {
-        "query": "ebola uganda 2026",
-        "breakout_value": "1600",
+        "breakout_value": "43800",
         "type": "rising"
       },
       {
         "query": "ebola ausbruch aktuell",
-        "breakout_value": "1250",
+        "breakout_value": "6900",
         "type": "rising"
       },
       {
-        "query": "ebola outbreak 2026 map",
-        "breakout_value": "950",
+        "query": "epidemia ebola congo",
+        "breakout_value": "6750",
+        "type": "rising"
+      },
+      {
+        "query": "\u00e9pid\u00e9mie de maladie \u00e0 virus ebola en afrique de l ouest",
+        "breakout_value": "3800",
+        "type": "rising"
+      },
+      {
+        "query": "maladie \u00e0 virus ebola",
+        "breakout_value": "2650",
+        "type": "rising"
+      },
+      {
+        "query": "gor\u0105czka krwotoczna ebola",
+        "breakout_value": "2100",
+        "type": "rising"
+      },
+      {
+        "query": "ebola update in uganda today",
+        "breakout_value": "2100",
+        "type": "rising"
+      },
+      {
+        "query": "ebola bundibugyo",
+        "breakout_value": "2000",
+        "type": "rising"
+      },
+      {
+        "query": "ebola uganda 2026",
+        "breakout_value": "1500",
         "type": "rising"
       },
       {
         "query": "ebola vir\u00fcs\u00fc hastal\u0131\u011f\u0131",
-        "breakout_value": "800",
+        "breakout_value": "900",
         "type": "rising"
       },
       {
-        "query": "kenya ebola",
+        "query": "ebola outbreak 2026 map",
+        "breakout_value": "900",
+        "type": "rising"
+      },
+      {
+        "query": "hantavirus",
+        "breakout_value": "650",
+        "type": "rising"
+      },
+      {
+        "query": "ebola uitbraak",
+        "breakout_value": "650",
+        "type": "rising"
+      },
+      {
+        "query": "ebola kenya",
+        "breakout_value": "600",
+        "type": "rising"
+      },
+      {
+        "query": "ebola uganda",
         "breakout_value": "550",
-        "type": "rising"
-      },
-      {
-        "query": "uganda ebola",
-        "breakout_value": "500",
         "type": "rising"
       },
       {
@@ -2992,32 +3019,27 @@
         "type": "rising"
       },
       {
-        "query": "ebola uitbraak",
+        "query": "ebola aktuell",
         "breakout_value": "450",
         "type": "rising"
       },
       {
-        "query": "ebola in uganda",
-        "breakout_value": "400",
-        "type": "rising"
-      },
-      {
-        "query": "ebola aktuell",
+        "query": "ebola in kenya",
         "breakout_value": "400",
         "type": "rising"
       },
       {
         "query": "dr congo ebola outbreak",
-        "breakout_value": "400",
-        "type": "rising"
-      },
-      {
-        "query": "ebola in kenya",
         "breakout_value": "350",
         "type": "rising"
       },
       {
-        "query": "epidemia ebola congo",
+        "query": "ebola in uganda",
+        "breakout_value": "350",
+        "type": "rising"
+      },
+      {
+        "query": "como se contagia el ebola",
         "breakout_value": "300",
         "type": "rising"
       },
@@ -3032,23 +3054,13 @@
         "type": "rising"
       },
       {
+        "query": "congo ebola",
+        "breakout_value": "250",
+        "type": "rising"
+      },
+      {
         "query": "ebola kongo",
         "breakout_value": "200",
-        "type": "rising"
-      },
-      {
-        "query": "congo ebola",
-        "breakout_value": "200",
-        "type": "rising"
-      },
-      {
-        "query": "como se contagia el ebola",
-        "breakout_value": "200",
-        "type": "rising"
-      },
-      {
-        "query": "ebola sintomi",
-        "breakout_value": "180",
         "type": "rising"
       },
       {
@@ -3057,8 +3069,8 @@
         "type": "top"
       },
       {
-        "query": "ebola virus",
-        "breakout_value": "83",
+        "query": "virus ebola",
+        "breakout_value": "82",
         "type": "top"
       },
       {
@@ -3068,27 +3080,27 @@
       },
       {
         "query": "ebola outbreak 2026",
+        "breakout_value": "36",
+        "type": "top"
+      },
+      {
+        "query": "ebola who",
         "breakout_value": "35",
         "type": "top"
       },
       {
-        "query": "who ebola",
-        "breakout_value": "33",
+        "query": "congo ebola",
+        "breakout_value": "32",
         "type": "top"
       },
       {
         "query": "what is ebola",
-        "breakout_value": "31",
-        "type": "top"
-      },
-      {
-        "query": "congo ebola",
         "breakout_value": "30",
         "type": "top"
       },
       {
-        "query": "uganda ebola",
-        "breakout_value": "28",
+        "query": "ebola uganda",
+        "breakout_value": "29",
         "type": "top"
       },
       {
@@ -3113,32 +3125,32 @@
       },
       {
         "query": "cdc ebola",
-        "breakout_value": "17",
-        "type": "top"
-      },
-      {
-        "query": "ebola uganda 2026",
         "breakout_value": "16",
         "type": "top"
       },
       {
-        "query": "ebola disease",
+        "query": "ebola kenya",
         "breakout_value": "15",
         "type": "top"
       },
       {
-        "query": "kenya ebola",
+        "query": "ebola uganda 2026",
         "breakout_value": "15",
+        "type": "top"
+      },
+      {
+        "query": "ebola disease",
+        "breakout_value": "14",
         "type": "top"
       },
       {
         "query": "ebola drc",
-        "breakout_value": "13",
+        "breakout_value": "12",
         "type": "top"
       },
       {
         "query": "congo ebola outbreak",
-        "breakout_value": "13",
+        "breakout_value": "12",
         "type": "top"
       },
       {
@@ -3147,17 +3159,12 @@
         "type": "top"
       },
       {
-        "query": "ebola in uganda",
+        "query": "ebola uk",
         "breakout_value": "9",
         "type": "top"
       },
       {
         "query": "ebola spread",
-        "breakout_value": "9",
-        "type": "top"
-      },
-      {
-        "query": "ebola uk",
         "breakout_value": "9",
         "type": "top"
       },
@@ -3172,6 +3179,11 @@
         "type": "top"
       },
       {
+        "query": "ebola in uganda",
+        "breakout_value": "8",
+        "type": "top"
+      },
+      {
         "query": "ebola canada",
         "breakout_value": "8",
         "type": "top"
@@ -3179,58 +3191,58 @@
     ],
     "word_cloud": {
       "all_time": {
-        "malattia": 95,
+        "malattia": 96,
         "virus": 1,
         "cagliari": 2,
-        "hantavirus": 181,
-        "symptoms": 128,
+        "hantavirus": 182,
+        "symptoms": 129,
         "update": 2,
-        "uganda": 700,
+        "uganda": 707,
         "today": 1,
         "outbreak": 1,
         "ituri": 1,
         "death": 1,
         "toll": 1,
-        "congo": 544,
+        "congo": 549,
         "travel": 1,
         "restrictions": 1,
-        "ausbruch": 125,
-        "aktuell": 85,
+        "ausbruch": 127,
+        "aktuell": 87,
         "wie": 5,
         "wird": 5,
-        "bundibugyo": 157,
-        "maladie": 154,
-        "krwotoczna": 64,
-        "map": 78,
+        "bundibugyo": 158,
+        "maladie": 156,
+        "krwotoczna": 65,
+        "map": 79,
         "que": 55,
-        "como": 46,
+        "como": 47,
         "transmite": 5,
         "sintomi": 7,
-        "france": 68,
+        "france": 69,
         "objawy": 4,
         "hanta": 9,
-        "kenya": 163,
-        "spread": 23,
-        "vaccine": 80,
-        "kongo": 17,
+        "kenya": 166,
+        "spread": 24,
+        "vaccine": 81,
+        "kongo": 18,
         "oms": 1,
-        "canada": 45,
-        "contagia": 41,
-        "uitbraak": 40,
+        "canada": 46,
+        "contagia": 42,
+        "uitbraak": 41,
         "brote": 9,
         "frankreich": 35,
         "frankrijk": 8,
-        "cdc": 62,
-        "drc": 95,
-        "rdc": 85,
+        "cdc": 63,
+        "drc": 96,
+        "rdc": 86,
         "transmission": 13,
         "kyle": 40,
         "busch": 40,
         "treatment": 15,
-        "afrique": 44,
-        "ouest": 44,
+        "afrique": 45,
+        "ouest": 45,
         "meaning": 6,
-        "epidemia": 21
+        "epidemia": 22
       },
       "periods": {
         "2026-05-24": {
@@ -3878,46 +3890,47 @@
           "hantavirus": 3
         },
         "2026-12-14": {
-          "malattia": 1,
-          "uganda": 7,
-          "maladie": 2,
-          "afrique": 1,
-          "ouest": 1,
-          "bundibugyo": 1,
-          "krwotoczna": 1,
-          "ausbruch": 2,
-          "aktuell": 2,
-          "map": 1,
-          "kenya": 3,
-          "uitbraak": 1,
-          "congo": 5,
-          "epidemia": 1,
-          "rdc": 1,
-          "kongo": 1,
-          "como": 1,
-          "contagia": 1,
+          "malattia": 2,
+          "uganda": 14,
+          "maladie": 4,
+          "afrique": 2,
+          "ouest": 2,
+          "bundibugyo": 2,
+          "krwotoczna": 2,
+          "ausbruch": 4,
+          "aktuell": 4,
+          "map": 2,
+          "kenya": 6,
+          "uitbraak": 2,
+          "congo": 10,
+          "epidemia": 2,
+          "rdc": 2,
+          "kongo": 2,
+          "como": 2,
+          "contagia": 2,
           "sintomi": 1,
-          "symptoms": 1,
-          "cdc": 1,
-          "drc": 1,
-          "france": 1,
-          "spread": 1,
-          "vaccine": 1,
-          "canada": 1
+          "symptoms": 2,
+          "cdc": 2,
+          "drc": 2,
+          "france": 2,
+          "spread": 2,
+          "vaccine": 2,
+          "canada": 2,
+          "hantavirus": 1
         }
       }
     },
     "fetch_status": {
       "rising_searches": {
-        "last_success": "2026-12-15",
-        "last_attempt": "2026-12-15",
+        "last_success": "2026-12-16",
+        "last_attempt": "2026-12-16",
         "ok": true,
         "rising_count": 25,
         "top_count": 25
       },
       "related_topics": {
         "last_success": null,
-        "last_attempt": "2026-12-15",
+        "last_attempt": "2026-12-16",
         "ok": false,
         "error": "list index out of range"
       }
@@ -26737,6 +26750,258 @@
           "breakout_value": "8",
           "type": "top"
         }
+      ],
+      "2026-12-16": [
+        {
+          "query": "malattia da virus ebola",
+          "breakout_value": "43800",
+          "type": "rising"
+        },
+        {
+          "query": "ebola ausbruch aktuell",
+          "breakout_value": "6900",
+          "type": "rising"
+        },
+        {
+          "query": "epidemia ebola congo",
+          "breakout_value": "6750",
+          "type": "rising"
+        },
+        {
+          "query": "\u00e9pid\u00e9mie de maladie \u00e0 virus ebola en afrique de l ouest",
+          "breakout_value": "3800",
+          "type": "rising"
+        },
+        {
+          "query": "maladie \u00e0 virus ebola",
+          "breakout_value": "2650",
+          "type": "rising"
+        },
+        {
+          "query": "gor\u0105czka krwotoczna ebola",
+          "breakout_value": "2100",
+          "type": "rising"
+        },
+        {
+          "query": "ebola update in uganda today",
+          "breakout_value": "2100",
+          "type": "rising"
+        },
+        {
+          "query": "ebola bundibugyo",
+          "breakout_value": "2000",
+          "type": "rising"
+        },
+        {
+          "query": "ebola uganda 2026",
+          "breakout_value": "1500",
+          "type": "rising"
+        },
+        {
+          "query": "ebola vir\u00fcs\u00fc hastal\u0131\u011f\u0131",
+          "breakout_value": "900",
+          "type": "rising"
+        },
+        {
+          "query": "ebola outbreak 2026 map",
+          "breakout_value": "900",
+          "type": "rising"
+        },
+        {
+          "query": "hantavirus",
+          "breakout_value": "650",
+          "type": "rising"
+        },
+        {
+          "query": "ebola uitbraak",
+          "breakout_value": "650",
+          "type": "rising"
+        },
+        {
+          "query": "ebola kenya",
+          "breakout_value": "600",
+          "type": "rising"
+        },
+        {
+          "query": "ebola uganda",
+          "breakout_value": "550",
+          "type": "rising"
+        },
+        {
+          "query": "ebola outbreak 2026",
+          "breakout_value": "500",
+          "type": "rising"
+        },
+        {
+          "query": "ebola aktuell",
+          "breakout_value": "450",
+          "type": "rising"
+        },
+        {
+          "query": "ebola in kenya",
+          "breakout_value": "400",
+          "type": "rising"
+        },
+        {
+          "query": "dr congo ebola outbreak",
+          "breakout_value": "350",
+          "type": "rising"
+        },
+        {
+          "query": "ebola in uganda",
+          "breakout_value": "350",
+          "type": "rising"
+        },
+        {
+          "query": "como se contagia el ebola",
+          "breakout_value": "300",
+          "type": "rising"
+        },
+        {
+          "query": "ebola rdc",
+          "breakout_value": "250",
+          "type": "rising"
+        },
+        {
+          "query": "ebola ausbruch",
+          "breakout_value": "250",
+          "type": "rising"
+        },
+        {
+          "query": "congo ebola",
+          "breakout_value": "250",
+          "type": "rising"
+        },
+        {
+          "query": "ebola kongo",
+          "breakout_value": "200",
+          "type": "rising"
+        },
+        {
+          "query": "ebola 2026",
+          "breakout_value": "100",
+          "type": "top"
+        },
+        {
+          "query": "virus ebola",
+          "breakout_value": "82",
+          "type": "top"
+        },
+        {
+          "query": "ebola outbreak",
+          "breakout_value": "82",
+          "type": "top"
+        },
+        {
+          "query": "ebola outbreak 2026",
+          "breakout_value": "36",
+          "type": "top"
+        },
+        {
+          "query": "ebola who",
+          "breakout_value": "35",
+          "type": "top"
+        },
+        {
+          "query": "congo ebola",
+          "breakout_value": "32",
+          "type": "top"
+        },
+        {
+          "query": "what is ebola",
+          "breakout_value": "30",
+          "type": "top"
+        },
+        {
+          "query": "ebola uganda",
+          "breakout_value": "29",
+          "type": "top"
+        },
+        {
+          "query": "ebola symptoms",
+          "breakout_value": "23",
+          "type": "top"
+        },
+        {
+          "query": "ebola news",
+          "breakout_value": "20",
+          "type": "top"
+        },
+        {
+          "query": "ebola africa",
+          "breakout_value": "19",
+          "type": "top"
+        },
+        {
+          "query": "ebola cases",
+          "breakout_value": "17",
+          "type": "top"
+        },
+        {
+          "query": "cdc ebola",
+          "breakout_value": "16",
+          "type": "top"
+        },
+        {
+          "query": "ebola kenya",
+          "breakout_value": "15",
+          "type": "top"
+        },
+        {
+          "query": "ebola uganda 2026",
+          "breakout_value": "15",
+          "type": "top"
+        },
+        {
+          "query": "ebola disease",
+          "breakout_value": "14",
+          "type": "top"
+        },
+        {
+          "query": "ebola drc",
+          "breakout_value": "12",
+          "type": "top"
+        },
+        {
+          "query": "congo ebola outbreak",
+          "breakout_value": "12",
+          "type": "top"
+        },
+        {
+          "query": "ebola france",
+          "breakout_value": "9",
+          "type": "top"
+        },
+        {
+          "query": "ebola uk",
+          "breakout_value": "9",
+          "type": "top"
+        },
+        {
+          "query": "ebola spread",
+          "breakout_value": "9",
+          "type": "top"
+        },
+        {
+          "query": "ebola update",
+          "breakout_value": "9",
+          "type": "top"
+        },
+        {
+          "query": "ebola vaccine",
+          "breakout_value": "8",
+          "type": "top"
+        },
+        {
+          "query": "ebola in uganda",
+          "breakout_value": "8",
+          "type": "top"
+        },
+        {
+          "query": "ebola canada",
+          "breakout_value": "8",
+          "type": "top"
+        }
       ]
     }
   },
@@ -27255,7 +27520,7 @@
     }
   ],
   "trajectory_analysis": {
-    "computed_at": "2026-12-15",
+    "computed_at": "2026-12-16",
     "cfr_trend": {
       "points": [
         {
@@ -27608,8 +27873,8 @@
       "n_points": 82
     },
     "search_correlation": {
-      "n": 214,
-      "rho": -0.68,
+      "n": 215,
+      "rho": -0.684,
       "interpretation_note": "Google Trends scores are normalized to the peak within the queried window, not absolute volume. A negative rho here often reflects an early attention spike followed by decay, not declining concern - compare against the search interest chart before drawing conclusions."
     },
     "insufficient_data": false
